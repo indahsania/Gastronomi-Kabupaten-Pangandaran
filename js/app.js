@@ -317,7 +317,7 @@ function jalankan(GASTRONOMI) {
       "<table><tr><th>Radius</th><th>Lokasi di dalamnya</th></tr>" + baris + "</table>" +
       '<div class="rad">' + rad.map(function (r) { return '<button type="button" class="neu" data-r="' + r + '">Tampilkan ' + (r < 1000 ? r + " m" : r / 1000 + " km") + "</button>"; }).join("") +
       (radiusAktif ? '<button type="button" class="neu" data-r="0">Hapus lingkaran</button>' : "") + "</div>" +
-      '<p class="kecil">Koordinat lokasi masih perkiraan dari Google Maps, dan titik tanpa koordinat tidak dihitung. Analisis kepadatan (KDE) dan jaringan jalan dikerjakan di QGIS setelah koordinat hasil survei GPS terkumpul.</p>';
+      '<p class="kecil">Koordinat lokasi masih perkiraan dari Google Maps.</p>';
   }
 
   function kotak(x, y, w, judul, f) {
@@ -351,7 +351,7 @@ function jalankan(GASTRONOMI) {
       "<li>Pada bagian Lokasi, tekan Lihat di peta untuk memperbesar titik, atau Rute untuk membuka Google Maps.</li>" +
       "<li>Penanda bergaris putus berarti koordinat belum ada dan posisinya hanya sementara.</li></ol>" +
       '<p class="kecil">Sumber data saat ini: ' + (window.SUMBER_AKTIF || "data cadangan") + ". Kolom foto terbaca pada " + GASTRONOMI.filter(function (g) { return g.foto; }).length + " dari " + GASTRONOMI.length + " gastronomi, kolom foto_ikon pada " + GASTRONOMI.filter(function (g) { return g.foto_ikon; }).length + ".</p>" +
-      '<p class="kecil">Data berasal dari studi dokumentasi dan pengecekan silang sumber. Takaran dan langkah yang bertuliskan isi dari narasumber akan dilengkapi lewat wawancara.</p>';
+      '<p class="kecil">Data berasal dari studi dokumentasi dan pengecekan silang sumber.</p>';
   }
 
   var TAB = [["Tentang", tabTentang], ["Analisis", tabAnalisis], ["Basis data", tabBasis], ["Panduan", tabPanduan]];
